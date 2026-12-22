@@ -1,0 +1,32 @@
+{
+  "model": "Random Forest",
+  "feature_columns": [
+    "url_length",
+    "hostname_length",
+    "path_length",
+    "count_dots",
+    "count_hyphens",
+    "count_at",
+    "count_question",
+    "count_equal",
+    "count_slash",
+    "count_digits",
+    "digit_ratio",
+    "count_subdomains_approx",
+    "has_ip_host",
+    "uses_https",
+    "count_percent",
+    "count_ampersand"
+  ],
+  "phishing_label": 0,
+  "legitimate_label": 1,
+  "reference_threshold": 0.5,
+  "experimental_threshold": 0.18,
+  "external_evaluation_completed": true,
+  "status": "research_candidate",
+  "calibration_applied": false,
+  "python_version": "3.9.23",
+  "sklearn_version": "1.6.1",
+  "model_sha256": "39ae9842358270c9826ec035dae1c27b4fc6df21b41b4cc0e6f654d1e052d7f8",
+  "external_source": "https://doi.org/10.17632/hx4m73v2sf.2"
+}
